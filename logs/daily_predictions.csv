@@ -99,3 +99,4 @@ logged_at,data_through,model,spot,pred_ret_pct,pred_price,resolves_on,actual_pri
 2026-12-17,2026-12-15,catboost,3738.1,-0.1042,3734.21,,,,,
 2026-12-18,2026-12-16,catboost,3638.8,0.0687,3641.3,,,,,
 2026-12-19,2026-12-17,catboost,3734.6,-0.142,3729.3,,,,,
+2026-12-22,2026-12-18,catboost,3677.9,-0.0316,3676.74,,,,,
